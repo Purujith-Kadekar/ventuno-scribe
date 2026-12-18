@@ -1,0 +1,22 @@
+{
+  "name": "scribe-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dark, Notion-style notes for the Ventuno Q: Daily blog + Voice notes. Vercel + Firestore.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test:unit": "node --test test/unit.test.js",
+    "test:api": "node --test test/api.test.js",
+    "hash-passcode": "node scripts/hash-passcode.js"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^9.4.0",
+    "firebase-admin": "^14.5.0",
+    "next": "^14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "engines": { "node": "22.x" }
+}
